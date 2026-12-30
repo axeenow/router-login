@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welche Adresse hat mein Router? Login-Übersicht | routerhelfer</title>
+<meta name="description" content="Router-Adresse finden: 192.168.2.1, 192.168.178.1, 192.168.0.1, 192.168.1.1 und 192.168.8.1 im Überblick, mit Passwort-Fundort und Hilfe, wenn die Seite nicht lädt.">
+<link rel="canonical" href="https://axeenow.github.io/router-login/">
+<link rel="icon" type="image/png" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<meta property="og:title" content="Welche Adresse hat mein Router?"><meta property="og:image" content="https://axeenow.github.io/router-login/og.png"><meta property="og:url" content="https://axeenow.github.io/router-login/">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css">
+<style>
+.pick .chips button[aria-pressed=true]{background:var(--de-gold);color:var(--color-ink)}
+.tbl{overflow-x:auto} .tbl table{width:100%;border-collapse:collapse} .tbl th,.tbl td{text-align:left;padding:var(--space-sm);border-bottom:1px solid var(--color-rule,#ddd);vertical-align:top}
+.faq details{border-bottom:1px solid var(--color-rule,#ddd);padding:var(--space-sm) 0} .faq summary{cursor:pointer;font-weight:700}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum öffnet sich die Router-Seite nicht?", "acceptedAnswer": {"@type": "Answer", "text": "Meist ist das Gerät nicht mit dem Router verbunden, sondern mit dem Handynetz oder einem VPN. Verbinden Sie sich mit dem WLAN des Routers oder per Kabel und tippen Sie die Adresse oben in die Adresszeile, nicht in das Suchfeld."}}, {"@type": "Question", "name": "Ist das Router-Passwort dasselbe wie das WLAN-Passwort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Auf dem Aufkleber stehen zwei Angaben: das Passwort für die Router-Oberfläche und der WLAN-Schlüssel. Für die Anmeldung brauchen Sie das Router-Passwort."}}, {"@type": "Question", "name": "Funktioniert die Adresse auch von unterwegs?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Adressen wie 192.168.2.1 gelten nur im eigenen Heimnetz. Von außen kommen Sie nur über einen eigens eingerichteten Fernzugang oder VPN an den Router."}}, {"@type": "Question", "name": "Was mache ich, wenn keine der Adressen passt?", "acceptedAnswer": {"@type": "Answer", "text": "Lesen Sie die Adresse am Gerät ab: unter Windows mit ipconfig in der Zeile Standardgateway, am Handy in den WLAN-Details. Diese Adresse ist immer die richtige."}}, {"@type": "Question", "name": "Ist diese Seite vom Anbieter?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. routerhelfer.de ist unabhängig und nicht mit Telekom, AVM, Vodafone, O2 oder 1&1 verbunden. Die Angaben stammen aus den offiziellen Handbüchern."}}]}, {"@context": "https://schema.org", "@type": "Article", "headline": "Welche Adresse hat mein Router?", "dateModified": "2026-12-30", "author": {"@type": "Person", "name": "Azhar Abbas", "url": "https://routerhelfer.de/ueber-uns/", "sameAs": ["https://www.linkedin.com/in/azharabbas-seo"]}, "publisher": {"@type": "Organization", "name": "routerhelfer.de", "url": "https://routerhelfer.de/"}}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav">
+  <nav class="nav__pill" aria-label="Hauptmenü">
+    <a class="nav__mark" href="https://routerhelfer.de/" aria-label="routerhelfer.de, zur Startseite"><img src="logo-icon.webp" width="30" height="30" alt=""><span class="nav__name">router<span class="nav__h">helfer</span><span class="nav__tld">.de</span></span></a>
+    <ul class="nav__links"><li><a href="#finden">Adresse finden</a></li><li><a href="#tabelle">Übersicht</a></li><li><a href="#fragen">Fragen</a></li></ul>
+    <a class="btn" href="https://routerhelfer.de/">Zu routerhelfer.de</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" id="login">
+    <div class="container hero__grid">
+      <div class="hero__text"><span class="de-chip">Für Anschlüsse in Deutschland</span>
+        <h1>Welche Adresse hat mein Router?</h1>
+        <p class="lead">Wählen Sie Ihren Router. Sie sehen sofort die Adresse, wo das Passwort steht, und den Weg zur Router-Seite.</p>
+      </div>
+      <div class="tool pick">
+        <span class="label">Mein Router</span>
+        <div class="chips" role="group" aria-label="Router auswählen"><button type="button" data-k="telekom" aria-pressed="false">Telekom Speedport</button><button type="button" data-k="fritz" aria-pressed="false">FRITZ!Box und 1&amp;1 HomeServer</button><button type="button" data-k="vodafone" aria-pressed="false">Vodafone Station</button><button type="button" data-k="o2" aria-pressed="false">O2 HomeBox</button><button type="button" data-k="giga" aria-pressed="false">Vodafone GigaCube und LTE-Router</button></div>
+        <div class="plate" aria-live="polite">
+          <span class="label">Router-Adresse</span>
+          <span class="plate__figure" id="pa">192.168.x.x</span>
+          <span class="plate__device" id="pl">Bitte Router wählen</span>
+          <span class="plate__note" id="pp"></span>
+          <div class="plate__actions"><a class="btn btn--primary" id="po" href="#finden" target="_blank" rel="noopener">Router-Seite öffnen</a> <a class="btn" id="pu" href="https://routerhelfer.de/">Ausführliche Anleitung</a></div>
+          <p class="plate__note">Klappt nur im eigenen WLAN oder per Kabel am Router.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band--paper2">
+    <div class="container">
+      <div class="section__head"><h2>In drei Schritten angemeldet</h2></div>
+      <ol class="route">
+        <li><span class="step">1</span><h3>Verbinden</h3><p>Per WLAN oder Kabel mit dem Router. Mobile Daten am Handy kurz ausschalten.</p></li>
+        <li><span class="step">2</span><h3>Adresse eintippen</h3><p>Oben in die Adresszeile des Browsers, nicht in das Suchfeld.</p></li>
+        <li><span class="step">3</span><h3>Passwort eingeben</h3><p>Das Router-Passwort vom Aufkleber, nicht den WLAN-Schlüssel.</p></li>
+      </ol>
+      <figure class="ill" data-ill="bar"><svg viewBox="0 0 900 340" role="img" aria-label="Browser: 192.168.2.1 oben in die Adresszeile tippen, nicht in das Suchfeld"><rect x="30" y="20" width="840" height="300" rx="14" class="i-o"/><line x1="30" y1="72" x2="870" y2="72" class="i-h"/><circle cx="60" cy="46" r="7" class="i-h"/><circle cx="84" cy="46" r="7" class="i-h"/><circle cx="108" cy="46" r="7" class="i-h"/><rect x="140" y="30" width="580" height="32" rx="16" class="i-hl"/><text x="162" y="53" class="i-big" text-anchor="start">192.168.2.1</text><rect x="240" y="170" width="420" height="46" rx="23" class="i-p"/><text x="266" y="199" class="i-mut" text-anchor="start">Suchen …</text><path class="i-bad" d="M614 179l28 28M642 179l-28 28"/><text x="240" y="250" class="i-sm" text-anchor="start">Nicht ins Suchfeld: die Suche findet Ihren Router nicht.</text><path class="i-arr" d="M740 60 l26 -20 v12 h40 v16 h-40 v12z"/><g class="i-pin"><circle cx="830" cy="50" r="17"/><text x="830" y="57">1</text></g></svg><figcaption>Schema, kein Foto. 1: <code>192.168.2.1</code> oben in die Adresszeile tippen, dann Enter.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" id="tabelle">
+    <div class="container">
+      <div class="section__head"><h2>Alle Router-Adressen im Überblick</h2><p class="lead">Die Standardadressen der Router, die in Deutschland am häufigsten verbaut sind.</p></div>
+      <div class="tbl"><table><thead><tr><th>Router</th><th>Adresse</th><th>Wo das Passwort steht</th><th></th></tr></thead><tbody><tr><td>Telekom Speedport</td><td><code>192.168.2.1</code> oder <code>speedport.ip</code></td><td>Gerätepasswort auf dem Aufkleber an der Unterseite (Pro Plus: unter der Abdeckung)</td><td><a href="https://routerhelfer.de/192-168-2-1/">Anleitung</a></td></tr><tr><td>FRITZ!Box und 1&amp;1 HomeServer</td><td><code>192.168.178.1</code> oder <code>fritz.box</code></td><td>FRITZ!Box-Kennwort auf dem Aufkleber unter dem Gerät</td><td><a href="https://routerhelfer.de/192-168-178-1/">Anleitung</a></td></tr><tr><td>Vodafone Station</td><td><code>192.168.0.1</code></td><td>Passwort auf dem Aufkleber am Gerät, Benutzername meist admin</td><td><a href="https://routerhelfer.de/192-168-0-1/">Anleitung</a></td></tr><tr><td>O2 HomeBox</td><td><code>192.168.1.1</code> oder <code>o2.box</code></td><td>HomeBox 6441, 6641, 6741: kein Passwort ab Werk, Sie legen es selbst fest. HomeBox 6742: auf dem Aufkleber</td><td><a href="https://routerhelfer.de/192-168-1-1/">Anleitung</a></td></tr><tr><td>Vodafone GigaCube und LTE-Router</td><td><code>192.168.8.1</code> oder <code>giga.cube</code></td><td>Passwort auf dem Aufkleber am Gerät</td><td><a href="https://routerhelfer.de/192-168-8-1/">Anleitung</a></td></tr></tbody></table></div>
+      <p class="mock__note">Hat jemand die Adresse geändert, gilt sie nicht mehr. Dann hilft der nächste Abschnitt.</p>
+    </div>
+  </section>
+
+  <section class="section band--ink" id="finden">
+    <div class="container">
+      <div class="section__head"><h2>Die Adresse selbst herausfinden</h2><p class="lead">Jedes Gerät im Heimnetz kennt die Adresse seines Routers. So lesen Sie sie ab.</p></div>
+      <ul class="rows">
+        <li><span>Windows</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Eingabeaufforderung öffnen, <code>ipconfig</code> eingeben, Zeile „Standardgateway“</span></li>
+        <li><span>Mac</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Systemeinstellungen, Netzwerk, Verbindung wählen, Details, Feld „Router“</span></li>
+        <li><span>Android</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Einstellungen, WLAN, auf das verbundene Netz tippen, Eintrag „Gateway“</span></li>
+        <li><span>iPhone</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Einstellungen, WLAN, das (i) neben dem Netz, Feld „Router“</span></li>
+      </ul>
+      <figure class="ill" data-ill="gateway"><svg viewBox="0 0 900 300" role="img" aria-label="Wo Windows, Mac, Android und iPhone die Router-Adresse anzeigen"><rect x="30" y="30" width="195" height="250" rx="14" class="i-o"/><text x="127" y="66" class="i-lbl" text-anchor="middle">Windows</text><line x1="30" y1="84" x2="225" y2="84" class="i-h"/><text x="48" y="120" class="i-sm" text-anchor="start">ipconfig</text><rect x="44" y="160" width="167" height="44" rx="6" class="i-hl"/><text x="54" y="188" class="i-b" text-anchor="start">Standardgateway</text><text x="54" y="236" class="i-mut" text-anchor="start">192.168.x.x</text><g class="i-pin"><circle cx="202" cy="138" r="17"/><text x="202" y="145">1</text></g><rect x="245" y="30" width="195" height="250" rx="14" class="i-o"/><text x="342" y="66" class="i-lbl" text-anchor="middle">Mac</text><line x1="245" y1="84" x2="440" y2="84" class="i-h"/><text x="263" y="120" class="i-sm" text-anchor="start">Netzwerk, Details</text><rect x="259" y="160" width="167" height="44" rx="6" class="i-hl"/><text x="269" y="188" class="i-b" text-anchor="start">Router</text><text x="269" y="236" class="i-mut" text-anchor="start">192.168.x.x</text><g class="i-pin"><circle cx="417" cy="138" r="17"/><text x="417" y="145">2</text></g><rect x="460" y="30" width="195" height="250" rx="14" class="i-o"/><text x="557" y="66" class="i-lbl" text-anchor="middle">Android</text><line x1="460" y1="84" x2="655" y2="84" class="i-h"/><text x="478" y="120" class="i-sm" text-anchor="start">WLAN-Details</text><rect x="474" y="160" width="167" height="44" rx="6" class="i-hl"/><text x="484" y="188" class="i-b" text-anchor="start">Gateway</text><text x="484" y="236" class="i-mut" text-anchor="start">192.168.x.x</text><g class="i-pin"><circle cx="632" cy="138" r="17"/><text x="632" y="145">3</text></g><rect x="675" y="30" width="195" height="250" rx="14" class="i-o"/><text x="772" y="66" class="i-lbl" text-anchor="middle">iPhone</text><line x1="675" y1="84" x2="870" y2="84" class="i-h"/><text x="693" y="120" class="i-sm" text-anchor="start">WLAN, (i)</text><rect x="689" y="160" width="167" height="44" rx="6" class="i-hl"/><text x="699" y="188" class="i-b" text-anchor="start">Router</text><text x="699" y="236" class="i-mut" text-anchor="start">192.168.x.x</text><g class="i-pin"><circle cx="847" cy="138" r="17"/><text x="847" y="145">4</text></g></svg><figcaption>Schema, kein Foto. Die markierte Zeile zeigt die Adresse Ihres Routers.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head"><h2>Die Seite lädt nicht?</h2></div>
+      <ul class="rows">
+        <li><span>Falsches Netz</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Mit dem WLAN des Routers verbinden, nicht mit dem Handynetz</span></li>
+        <li><span>VPN aktiv</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">VPN kurz ausschalten</span></li>
+        <li><span>https erzwungen</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right"><code>http://</code> vor die Adresse setzen</span></li>
+        <li><span>In die Suche getippt</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Adresse in die Adresszeile ganz oben</span></li>
+        <li><span>Router reagiert nicht</span><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg><span class="right">Netzstecker ziehen, 30 Sekunden warten, wieder einstecken</span></li>
+      </ul>
+      <p>Hilft das nicht, finden Sie auf <a href="https://routerhelfer.de/">routerhelfer.de</a> für jeden Router eine eigene Anleitung mit Lampen, Reset und Passwort-Hilfe.</p>
+    </div>
+  </section>
+
+  <section class="section band--paper2">
+    <div class="container split">
+      <div class="section__head"><h2>Nach der Anmeldung</h2></div>
+      <div class="prose"><p>Ändern Sie zuerst das Router-Passwort ab Werk und prüfen Sie, ob ein Update bereitsteht. Das BSI empfiehlt für das WLAN-Passwort mindestens 20 Zeichen.</p>
+      <p>Weiter geht es mit <a href="https://routerhelfer.de/wlan-passwort-aendern/">WLAN-Passwort ändern</a>, <a href="https://routerhelfer.de/router-absichern/">Router absichern</a> und <a href="https://routerhelfer.de/speedtest/">Speedtest</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section faq" id="fragen">
+    <div class="container">
+      <div class="section__head"><h2>Häufige Fragen</h2></div>
+      <details><summary>Warum öffnet sich die Router-Seite nicht?</summary><p>Meist ist das Gerät nicht mit dem Router verbunden, sondern mit dem Handynetz oder einem VPN. Verbinden Sie sich mit dem WLAN des Routers oder per Kabel und tippen Sie die Adresse oben in die Adresszeile, nicht in das Suchfeld.</p></details><details><summary>Ist das Router-Passwort dasselbe wie das WLAN-Passwort?</summary><p>Nein. Auf dem Aufkleber stehen zwei Angaben: das Passwort für die Router-Oberfläche und der WLAN-Schlüssel. Für die Anmeldung brauchen Sie das Router-Passwort.</p></details><details><summary>Funktioniert die Adresse auch von unterwegs?</summary><p>Nein. Adressen wie 192.168.2.1 gelten nur im eigenen Heimnetz. Von außen kommen Sie nur über einen eigens eingerichteten Fernzugang oder VPN an den Router.</p></details><details><summary>Was mache ich, wenn keine der Adressen passt?</summary><p>Lesen Sie die Adresse am Gerät ab: unter Windows mit ipconfig in der Zeile Standardgateway, am Handy in den WLAN-Details. Diese Adresse ist immer die richtige.</p></details><details><summary>Ist diese Seite vom Anbieter?</summary><p>Nein. routerhelfer.de ist unabhängig und nicht mit Telekom, AVM, Vodafone, O2 oder 1&amp;1 verbunden. Die Angaben stammen aus den offiziellen Handbüchern.</p></details>
+    </div>
+  </section>
+
+  <aside class="byline container"><p><strong>Von <a href="https://routerhelfer.de/ueber-uns/">Azhar Abbas</a></strong>, routerhelfer.de. Kurzübersicht zu den ausführlichen Anleitungen auf routerhelfer.de; alle Angaben stammen aus den Handbüchern der Hersteller. <a href="https://www.linkedin.com/in/azharabbas-seo" rel="me noopener" target="_blank">LinkedIn</a> · Zuletzt aktualisiert: <time datetime="2026-12-30">30. Dezember 2026</time></p></aside>
+</main>
+<footer class="footer"><div class="container"><p>© 2026 <a href="https://routerhelfer.de/">routerhelfer.de</a>, unabhängig von Telekom, AVM, Vodafone, O2 und 1&amp;1. Speedport, FRITZ!Box, GigaCube und HomeServer sind Marken ihrer Inhaber.</p></div></footer>
+<script>
+const D={"telekom": {"a": "192.168.2.1", "n": "speedport.ip", "p": "Gerätepasswort auf dem Aufkleber an der Unterseite (Pro Plus: unter der Abdeckung)", "u": "https://routerhelfer.de/192-168-2-1/", "l": "Telekom Speedport"}, "fritz": {"a": "192.168.178.1", "n": "fritz.box", "p": "FRITZ!Box-Kennwort auf dem Aufkleber unter dem Gerät", "u": "https://routerhelfer.de/192-168-178-1/", "l": "FRITZ!Box und 1&amp;1 HomeServer"}, "vodafone": {"a": "192.168.0.1", "n": "", "p": "Passwort auf dem Aufkleber am Gerät, Benutzername meist admin", "u": "https://routerhelfer.de/192-168-0-1/", "l": "Vodafone Station"}, "o2": {"a": "192.168.1.1", "n": "o2.box", "p": "HomeBox 6441, 6641, 6741: kein Passwort ab Werk, Sie legen es selbst fest. HomeBox 6742: auf dem Aufkleber", "u": "https://routerhelfer.de/192-168-1-1/", "l": "O2 HomeBox"}, "giga": {"a": "192.168.8.1", "n": "giga.cube", "p": "Passwort auf dem Aufkleber am Gerät", "u": "https://routerhelfer.de/192-168-8-1/", "l": "Vodafone GigaCube und LTE-Router"}};
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.pick [data-k]').forEach(b=>b.addEventListener('click',()=>{
+  const r=D[b.dataset.k];
+  document.querySelectorAll('.pick [data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('pa').textContent=r.a; $('pl').innerHTML=r.l+(r.n?' · auch '+r.n:''); $('pp').innerHTML=r.p;
+  $('po').href='http://'+r.a+'/'; $('pu').href=r.u;
+}));
+</script>
+</body>
+</html>
